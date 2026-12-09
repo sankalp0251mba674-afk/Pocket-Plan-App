@@ -1,0 +1,224 @@
+export interface SampleDatasetDescriptor {
+  id: string;
+  label: string;
+  fileName: string;
+  subtitle: string;
+  csv: string;
+}
+
+export const SAMPLE_DATASETS: SampleDatasetDescriptor[] = [
+  {
+    id: 'student_expenses',
+    label: 'Dataset A: Student Monthly Expenses',
+    fileName: 'student_monthly_expenses.csv',
+    subtitle: '62 student budget records · mixed currency/date formatting, missing values, duplicates, and outliers',
+    csv: `Student_ID,Month,City_Tier,Monthly_Allowance,Housing_Rent,Food_Dining,Transport,Study_Materials,Entertainment,Subscriptions,Total_Monthly_Expense,Part_Time_Income,Overspent_Flag
+STU-101,2026-01-15,Tier 1,1450,$620.00,310,85,65,140,28,1248,220,No
+STU-102,2026-01-15,tier 1,1300,590,340,95,40,210,45,1320,0,Yes
+STU-103,01/15/2026,Tier 2,1100,420,245,60,55,95,20,895,180,No
+STU-104,2026-01-15,Tier 1,1600,680,410,110,90,260,55,1605,150,Yes
+STU-105,2026-01-15,Tier 3,900,310,195,45,50,70,15,685,120,No
+STU-106,2026-01-15,Tier 2,1200,450,280,75,,135,32,972,200,No
+STU-107,2026-01-15,Tier 1,1500,640,380,100,70,220,42,1452,100,No
+STU-108,2026-01-15,Tier 2,1050,430,290,80,35,195,38,1068,0,Yes
+STU-109,2026-02-15,Tier 1,1450,620,335,90,45,160,28,1278,240,No
+STU-110,2026-02-15,Tier 1,1300,590,390,105,110,230,45,1470,0,Yes
+STU-111,2026-02-15,Tier 2,1100,420,230,55,60,85,20,870,200,No
+STU-112,2026-02-15,Tier 1,1600,680,425,115,85,275,55,1635,160,Yes
+STU-113,2026-02-15,Tier 3,900,310,210,48,40,80,15,703,140,No
+STU-114,2026-02-15,Tier 2,1200,450,275,72,50,145,32,1024,180,No
+STU-115,2026-02-15,Tier 1,1500,640,360,95,1250,190,42,2577,100,Yes
+STU-116,2026-02-15,Tier 2,1050,430,310,88,30,210,38,1106,0,Yes
+STU-117,2026-03-15,Tier 1,1450,620,295,82,55,130,28,1210,260,No
+STU-118,2026-03-15,tier 1,1300,590,365,98,42,240,45,1380,0,Yes
+STU-119,2026-03-15,Tier 2,1100,420,255,64,48,105,20,912,190,No
+STU-120,2026-03-15,Tier 1,1600,680,395,108,75,245,55,1558,150,No
+STU-121,2026-03-15,Tier 3,900,310,,42,52,65,15,679,110,No
+STU-122,2026-03-15,Tier 2,1200,450,295,78,60,150,32,1065,210,No
+STU-123,2026-03-15,Tier 1,1500,640,350,92,65,180,42,1369,120,No
+STU-124,2026-03-15,Tier 2,1050,430,320,85,25,225,38,1123,0,Yes
+STU-125,2026-04-15,Tier 1,1450,$620.00,305,80,50,135,28,1218,250,No
+STU-126,2026-04-15,Tier 1,1300,590,355,94,38,205,45,1327,0,Yes
+STU-127,2026-04-15,Tier 2,1100,420,240,58,44,90,20,872,185,No
+STU-128,2026-04-15,Tier 1,1600,680,430,120,95,290,55,1670,140,Yes
+STU-129,2026-04-15,Tier 3,900,310,190,40,35,75,15,665,130,No
+STU-130,2026-04-15,Tier 2,1200,450,265,70,55,130,32,1002,220,No
+STU-131,2026-04-15,Tier 1,1500,640,370,96,62,200,42,1410,110,No
+STU-132,2026-04-15,Tier 2,1050,430,295,82,40,190,38,1075,0,Yes
+STU-133,2026-05-15,Tier 1,1450,620,315,84,48,145,28,1240,240,No
+STU-134,2026-05-15,Tier 1,1300,590,375,102,45,235,45,1392,0,Yes
+STU-135,2026-05-15,Tier 2,1100,420,250,62,50,100,20,902,175,No
+STU-136,2026-05-15,Tier 1,1600,680,405,112,80,250,55,1582,160,No
+STU-137,2026-05-15,Tier 3,900,310,205,46,45,82,15,703,125,No
+STU-138,2026-05-15,Tier 2,1200,450,285,74,,140,32,981,195,No
+STU-139,2026-05-15,Tier 1,1500,640,390,104,980,215,42,2371,100,Yes
+STU-140,2026-05-15,Tier 2,1050,430,305,86,32,205,38,1096,0,Yes
+STU-141,2026-06-15,Tier 1,1450,620,320,88,42,155,28,1253,230,No
+STU-142,2026-06-15,Tier 1,1300,590,360,96,35,220,45,1346,0,Yes
+STU-143,2026-06-15,Tier 2,1100,420,238,59,40,95,20,872,210,No
+STU-144,2026-06-15,Tier 1,1600,680,440,124,72,285,55,1656,150,Yes
+STU-145,2026-06-15,Tier 3,900,310,198,44,38,72,15,677,140,No
+STU-146,2026-06-15,Tier 2,1200,450,272,71,48,138,32,1011,205,No
+STU-147,2026-06-15,Tier 1,1500,640,365,94,58,195,42,1394,115,No
+STU-148,2026-06-15,Tier 2,1050,430,312,89,28,215,38,1112,0,Yes
+STU-149,2026-07-15,Tier 1,1450,620,310,86,40,148,28,1232,245,No
+STU-150,2026-07-15,Tier 1,1300,590,370,100,36,230,45,1371,0,Yes
+STU-151,2026-07-15,Tier 2,1100,420,248,61,42,98,20,889,190,No
+STU-152,2026-07-15,Tier 1,1600,680,415,116,68,265,55,1599,155,No
+STU-153,2026-07-15,Tier 3,900,310,202,45,36,78,15,686,135,No
+STU-154,2026-07-15,Tier 2,1200,450,282,73,46,142,32,1025,215,No
+STU-155,2026-07-15,Tier 1,1500,640,375,98,60,205,42,1420,105,No
+STU-156,2026-07-15,Tier 2,1050,430,300,84,30,198,38,1080,0,Yes
+STU-157,2026-08-15,Tier 1,1450,620,325,85,78,150,28,1286,250,No
+STU-158,2026-08-15,Tier 1,1300,590,382,105,65,245,45,1432,0,Yes
+STU-159,2026-08-15,Tier 2,1100,420,252,63,70,102,20,927,195,No
+STU-160,2026-08-15,Tier 1,1600,680,420,118,88,270,55,1631,150,Yes
+STU-101,2026-01-15,Tier 1,1450,$620.00,310,85,65,140,28,1248,220,No
+STU-105,2026-01-15,Tier 3,900,310,195,45,50,70,15,685,120,No`,
+  },
+  {
+    id: 'customer_sales',
+    label: 'Dataset B: Customer Sales & Behaviour',
+    fileName: 'customer_sales_behaviour.csv',
+    subtitle: '72 retail customer profiles · RFM metrics, loyalty tiers, basket spend, discount sensitivity, and return rate',
+    csv: `Customer_ID,Signup_Date,Age,Region,Loyalty_Tier,Orders_Last_12M,Avg_Order_Value,Discount_Used_Pct,Days_Since_Last_Order,Support_Tickets,Total_Annual_Spend,Churned
+CUST-2001,2024-03-12,29,North,Gold,18,142.50,10,12,0,2565.00,No
+CUST-2002,2024-05-19,44,South,Silver,7,88.00,15,64,2,616.00,Yes
+CUST-2003,2023-11-04,35,East,Platinum,29,215.00,5,6,0,6235.00,No
+CUST-2004,2024-08-22,24,West,Bronze,3,52.00,25,118,3,156.00,Yes
+CUST-2005,2024-01-17,51,North,Gold,15,168.00,8,19,1,2520.00,No
+CUST-2006,2024-06-30,38,South,Silver,9,94.50,12,42,1,850.50,No
+CUST-2007,2023-09-14,47,East,Platinum,34,240.00,5,4,0,8160.00,No
+CUST-2008,2024-10-03,22,West,Bronze,2,45.00,30,145,2,90.00,Yes
+CUST-2009,2024-02-28,33,North,Silver,11,112.00,14,28,1,1232.00,No
+CUST-2010,2024-07-11,,South,Bronze,4,61.00,20,96,2,244.00,Yes
+CUST-2011,2023-12-08,41,East,Gold,21,155.00,10,15,0,3255.00,No
+CUST-2012,2024-04-25,31,West,Silver,8,98.00,18,55,1,784.00,No
+CUST-2013,2024-09-09,27,North,Bronze,5,67.50,22,74,1,337.50,Yes
+CUST-2014,2023-08-19,56,South,Platinum,26,205.00,5,9,0,5330.00,No
+CUST-2015,2024-11-01,26,East,Bronze,3,58.00,25,102,2,174.00,Yes
+CUST-2016,2024-03-29,39,West,Gold,16,149.00,10,21,1,2384.00,No
+CUST-2017,2024-05-07,45,North,Silver,10,104.00,15,39,0,1040.00,No
+CUST-2018,2024-06-14,30,South,Bronze,4,63.00,20,88,3,252.00,Yes
+CUST-2019,2023-10-21,52,East,Platinum,31,228.00,4,7,0,7068.00,No
+CUST-2020,2024-08-05,36,West,Silver,9,91.00,16,49,1,819.00,No
+CUST-2021,2024-01-30,42,North,Gold,19,162.00,8,14,0,3078.00,No
+CUST-2022,2024-07-23,28,South,Bronze,3,49.50,28,130,4,148.50,Yes
+CUST-2023,2024-02-11,48,East,Gold,17,158.00,9,18,1,2686.00,No
+CUST-2024,2024-09-27,25,West,Bronze,4,59.00,24,84,2,236.00,Yes
+CUST-2025,2023-11-18,37,North,Platinum,28,198.00,6,10,0,5544.00,No
+CUST-2026,2024-04-04,34,South,Silver,11,108.00,12,33,1,1188.00,No
+CUST-2027,2024-10-16,23,East,Bronze,2,42.00,30,156,3,84.00,Yes
+CUST-2028,2024-01-09,46,West,Gold,20,174.00,7,11,0,3480.00,No
+CUST-2029,2024-06-02,32,North,Silver,8,95.00,15,46,2,760.00,Yes
+CUST-2030,2023-09-29,54,South,Platinum,33,235.00,5,5,0,7755.00,No
+CUST-2031,2024-03-18,40,East,Gold,14,139.00,11,24,1,1946.00,No
+CUST-2032,2024-08-28,29,West,Silver,6,84.00,18,71,2,504.00,Yes
+CUST-2033,2024-05-12,35,North,Gold,18,151.00,9,16,0,2718.00,No
+CUST-2034,2024-11-14,,South,Bronze,3,54.00,25,112,2,162.00,Yes
+CUST-2035,2023-12-22,49,East,Platinum,27,212.00,5,8,0,5724.00,No
+CUST-2036,2024-07-06,31,West,Silver,10,101.00,14,36,1,1010.00,No
+CUST-2037,2024-02-03,43,North,Gold,16,147.00,10,20,0,2352.00,No
+CUST-2038,2024-09-19,27,South,Bronze,4,60.00,22,92,3,240.00,Yes
+CUST-2039,2023-10-08,58,East,Platinum,36,248.00,4,3,0,8928.00,No
+CUST-2040,2024-04-17,33,West,Silver,9,96.00,15,44,1,864.00,No
+CUST-2041,2024-01-24,39,North,Gold,17,154.00,9,17,0,2618.00,No
+CUST-2042,2024-06-21,26,South,Bronze,3,51.00,26,121,3,153.00,Yes
+CUST-2043,2024-03-05,44,East,Gold,19,166.00,8,13,1,3154.00,No
+CUST-2044,2024-08-14,30,West,Silver,7,89.00,17,62,2,623.00,Yes
+CUST-2045,2023-11-29,50,North,Platinum,30,220.00,5,6,0,6600.00,No
+CUST-2046,2024-05-25,36,South,Silver,11,106.00,13,31,0,1166.00,No
+CUST-2047,2024-10-28,24,East,Bronze,2,47.00,29,140,2,94.00,Yes
+CUST-2048,2024-02-19,47,West,Gold,21,171.00,7,12,0,3591.00,No
+CUST-2049,2024-07-17,32,North,Silver,9,93.00,16,51,1,837.00,No
+CUST-2050,2023-09-05,55,South,Platinum,32,232.00,5,7,0,7424.00,No
+CUST-2051,2024-04-11,38,East,Gold,15,144.00,10,22,1,2160.00,No
+CUST-2052,2024-09-03,28,West,Bronze,5,69.00,21,79,2,345.00,Yes
+CUST-2053,2024-01-12,42,North,Gold,18,159.00,8,15,0,2862.00,No
+CUST-2054,2024-06-08,25,South,Bronze,3,53.00,25,108,3,159.00,Yes
+CUST-2055,2023-12-15,51,East,Platinum,29,216.00,5,8,0,6264.00,No
+CUST-2056,2024-05-02,34,West,Silver,10,99.00,14,38,1,990.00,No
+CUST-2057,2024-03-22,45,North,Gold,16,148.00,10,19,0,2368.00,No
+CUST-2058,2024-08-09,29,South,Bronze,4,62.00,23,95,2,248.00,Yes
+CUST-2059,2023-10-14,57,East,Platinum,35,244.00,4,4,0,8540.00,No
+CUST-2060,2024-04-30,35,West,Silver,8,92.00,16,53,1,736.00,No
+CUST-2061,2024-02-08,40,North,Gold,19,164.00,8,14,0,3116.00,No
+CUST-2062,2024-07-29,27,South,Bronze,3,50.00,27,125,3,150.00,Yes
+CUST-2063,2024-01-21,46,East,Gold,20,169.00,7,13,1,3380.00,No
+CUST-2064,2024-09-12,31,West,Silver,7,87.00,17,67,2,609.00,Yes
+CUST-2065,2023-11-11,53,North,Platinum,31,224.00,5,6,0,6944.00,No
+CUST-2066,2024-06-18,37,South,Silver,12,114.00,12,29,0,1368.00,No
+CUST-2067,2024-10-22,22,East,Bronze,2,44.00,30,152,3,88.00,Yes
+CUST-2068,2024-03-01,48,West,Gold,22,176.00,7,10,0,3872.00,No
+CUST-2069,2024-05-15,33,North,Silver,9,97.00,15,43,1,873.00,No
+CUST-2070,2023-09-24,59,South,Platinum,34,242.00,4,5,0,8228.00,No
+CUST-2001,2024-03-12,29,North,Gold,18,142.50,10,12,0,2565.00,No`,
+  },
+  {
+    id: 'employee_operations',
+    label: 'Dataset C: Employee Performance & Operations',
+    fileName: 'employee_operations_performance.csv',
+    subtitle: '60 workforce records · tenure, overtime, training, project output, satisfaction, salary, and attrition status',
+    csv: `Employee_ID,Department,Role_Level,Company_Entity,Tenure_Years,Weekly_Hours,Overtime_Hours_Monthly,Training_Hours_Annual,Projects_Completed,Output_Quality_Score,Satisfaction_Rating,Annual_Salary,Left_Company
+EMP-501,Engineering,Senior,PocketOps Global,5.5,42,6,38,14,91,4.3,118000,No
+EMP-502,Sales,Mid,PocketOps Global,2.1,48,22,14,19,78,2.6,74000,Yes
+EMP-503,Finance,Senior,PocketOps Global,6.8,41,4,32,11,94,4.5,112000,No
+EMP-504,Operations,Junior,PocketOps Global,1.2,46,18,10,9,75,2.9,54000,Yes
+EMP-505,Engineering,Lead,PocketOps Global,8.2,43,5,44,17,96,4.6,142000,No
+EMP-506,Marketing,Mid,PocketOps Global,3.4,40,3,28,12,86,4.0,79000,No
+EMP-507,Sales,Junior,PocketOps Global,0.9,50,26,8,14,72,2.2,52000,Yes
+EMP-508,Operations,Mid,PocketOps Global,4.0,42,8,24,13,85,3.8,68000,No
+EMP-509,Engineering,Mid,PocketOps Global,3.1,44,10,30,13,88,3.9,94000,No
+EMP-510,Finance,Mid,PocketOps Global,3.7,41,5,26,10,89,,82000,No
+EMP-511,Sales,Senior,PocketOps Global,5.9,45,14,22,22,87,3.5,98000,No
+EMP-512,Operations,Lead,PocketOps Global,7.4,42,6,34,15,92,4.4,96000,No
+EMP-513,Marketing,Junior,PocketOps Global,1.5,45,16,12,10,76,2.8,56000,Yes
+EMP-514,Engineering,Mid,PocketOps Global,2.8,47,20,16,11,81,2.7,91000,Yes
+EMP-515,Finance,Lead,PocketOps Global,9.1,40,2,36,12,95,4.7,134000,No
+EMP-516,Sales,Mid,PocketOps Global,2.4,49,24,12,18,77,2.4,72000,Yes
+EMP-517,Operations,Mid,PocketOps Global,3.8,41,7,25,12,84,3.7,67000,No
+EMP-518,Engineering,Senior,PocketOps Global,6.2,42,5,40,15,93,4.4,124000,No
+EMP-519,Marketing,Senior,PocketOps Global,5.1,40,3,30,14,90,4.2,96000,No
+EMP-520,Operations,Junior,PocketOps Global,1.1,48,21,9,8,73,2.5,53000,Yes
+EMP-521,Engineering,Junior,PocketOps Global,1.4,41,4,34,9,82,4.0,76000,No
+EMP-522,Sales,Lead,PocketOps Global,7.0,44,10,28,25,91,4.1,115000,No
+EMP-523,Finance,Junior,PocketOps Global,1.6,40,3,22,8,83,3.9,61000,No
+EMP-524,Marketing,Mid,PocketOps Global,2.9,46,17,15,11,79,2.9,75000,Yes
+EMP-525,Engineering,Lead,PocketOps Global,8.8,42,4,46,18,97,4.8,148000,No
+EMP-526,Operations,Senior,PocketOps Global,6.0,42,6,29,14,90,4.2,84000,No
+EMP-527,Sales,Junior,PocketOps Global,1.0,51,28,6,13,70,2.1,51000,Yes
+EMP-528,Finance,Mid,PocketOps Global,4.2,40,4,27,11,88,4.1,85000,No
+EMP-529,Engineering,Mid,PocketOps Global,3.5,43,7,32,14,89,4.1,97000,No
+EMP-530,Marketing,Lead,PocketOps Global,7.6,41,4,35,16,93,4.5,114000,No
+EMP-531,Operations,Mid,PocketOps Global,2.6,47,19,14,11,78,2.8,64000,Yes
+EMP-532,Sales,Mid,PocketOps Global,3.3,43,9,24,17,85,3.6,78000,No
+EMP-533,Engineering,Senior,PocketOps Global,5.8,42,6,36,15,92,4.3,121000,No
+EMP-534,Finance,Senior,PocketOps Global,6.4,41,3,31,12,93,4.4,110000,No
+EMP-535,Operations,Junior,PocketOps Global,1.3,45,15,11,9,76,3.0,55000,Yes
+EMP-536,Marketing,Mid,PocketOps Global,3.2,40,2,26,12,87,4.0,78000,No
+EMP-537,Sales,Senior,PocketOps Global,5.4,44,12,24,21,88,3.7,95000,No
+EMP-538,Engineering,Mid,PocketOps Global,2.5,48,22,14,10,79,2.5,89000,Yes
+EMP-539,Finance,Mid,PocketOps Global,3.9,41,5,25,11,87,3.9,83000,No
+EMP-540,Operations,Lead,PocketOps Global,8.0,42,5,33,16,93,4.5,99000,No
+EMP-541,Marketing,Junior,PocketOps Global,1.7,41,5,20,10,81,3.7,58000,No
+EMP-542,Sales,Mid,PocketOps Global,2.0,49,25,11,16,75,2.3,71000,Yes
+EMP-543,Engineering,Senior,PocketOps Global,6.5,42,4,41,16,94,4.5,127000,No
+EMP-544,Operations,Mid,PocketOps Global,4.1,41,6,26,13,86,3.9,70000,No
+EMP-545,Finance,Junior,PocketOps Global,1.4,40,2,24,8,84,4.0,60000,No
+EMP-546,Sales,Lead,PocketOps Global,7.5,43,9,30,26,92,4.2,118000,No
+EMP-547,Engineering,Mid,PocketOps Global,3.0,44,9,29,13,87,,93000,No
+EMP-548,Marketing,Senior,PocketOps Global,5.3,40,3,31,15,91,4.3,98000,No
+EMP-549,Operations,Junior,PocketOps Global,0.8,49,23,8,7,71,2.2,52000,Yes
+EMP-550,Engineering,Lead,PocketOps Global,9.0,43,5,45,18,97,4.7,146000,No
+EMP-551,Sales,Junior,PocketOps Global,1.1,50,27,7,14,73,2.3,53000,Yes
+EMP-552,Finance,Lead,PocketOps Global,8.5,40,3,35,12,95,4.6,132000,No
+EMP-553,Operations,Senior,PocketOps Global,5.7,42,5,28,14,89,4.1,82000,No
+EMP-554,Marketing,Mid,PocketOps Global,2.7,46,18,14,11,78,2.7,74000,Yes
+EMP-555,Engineering,Junior,PocketOps Global,1.6,41,5,35,10,83,4.1,78000,No
+EMP-556,Sales,Mid,PocketOps Global,3.6,43,8,23,18,86,3.7,80000,No
+EMP-557,Finance,Mid,PocketOps Global,4.0,41,4,26,11,89,4.0,84000,No
+EMP-558,Operations,Mid,PocketOps Global,3.5,42,7,23,12,85,3.8,66000,No
+EMP-559,Engineering,Senior,PocketOps Global,6.1,42,5,39,15,93,4.4,122000,No
+EMP-502,Sales,Mid,PocketOps Global,2.1,48,22,14,19,78,2.6,74000,Yes`,
+  },
+];

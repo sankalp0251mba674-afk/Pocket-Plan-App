@@ -1,0 +1,6 @@
+{
+  "name": "PocketPlan AI – Intelligent Data Analytics Advisor",
+  "description": "Upload CSV or Excel datasets for automated profiling, statistical diagnostics, Gemini AI analytical objective discovery, dynamic ML algorithm recommendations, and executive reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
